@@ -1,3 +1,106 @@
+IAM ROLES
+
+AWS Identity and Access Management IAM Roles are AWS identities that provide temporary permissions to users, applications, or AWS services without using permanent credentials.
+
+Unlike IAM users, roles do not have:
+	•	Permanent username/password
+	•	Long-term access keys
+
+Instead, roles provide temporary security credentials.
+
+Advantages of IAM Roles in AWS
+
+1. Enhanced Security
+
+IAM roles use temporary credentials instead of permanent access keys.
+
+Benefits:
+	•	Reduces risk of credential theft
+	•	Credentials automatically expire
+	•	Safer than sharing passwords or access keys
+
+Example:
+	•	EC2 instance gets temporary access to S3 through a role.
+
+⸻
+
+2. No Need to Share Access Keys
+
+Applications and AWS services can access resources without hardcoding credentials.
+
+Without IAM roles:
+	•	Developers may store access keys in code.
+
+With IAM roles:
+	•	AWS automatically provides temporary credentials.
+
+This prevents:
+	•	Credential leakage
+	•	Secret exposure in GitHub repositories
+
+⸻
+
+3. Secure Access for AWS Services
+
+AWS services can securely interact with each other using roles.
+
+Example:
+	•	EC2 accesses S3
+	•	Lambda accesses DynamoDB
+	•	ECS accesses CloudWatch
+
+No manual credential management needed.
+
+⸻
+
+4. Supports Temporary Access
+
+IAM roles are ideal for temporary users or short-term tasks.
+
+Example:
+	•	Temporary employee
+	•	Third-party auditor
+	•	External consultant
+
+Permissions expire automatically after the session ends.
+
+⸻
+
+5. Cross-Account Access
+
+IAM roles allow users from one AWS account to access resources in another AWS account securely.
+
+Example:
+	•	Company A allows Company B to access a specific S3 bucket using a role.
+
+Useful in:
+	•	Multi-account AWS environments
+	•	Business partnerships
+
+⸻
+
+6. Easier Permission Management
+
+Permissions can be managed centrally through roles.
+
+Instead of:
+	•	Assigning permissions individually to many users
+
+You:
+	•	Assign users/services to the same role
+
+This simplifies administration.
+
+
+
+
+
+
+
+
+
+
+
 Q2 — IAM Access Management for ABCDocs
 Part 1: Login to AWS Console
 Open AWS Console
